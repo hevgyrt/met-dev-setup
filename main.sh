@@ -119,8 +119,5 @@ cd dev
 
 git config --global receive.denyCurrentBranch updateInstead
 
-git clone https://github.com/gauteh/max-m10s-rs.git
-git clone https://github.com/gauteh/sfy.git sfy-code
-git clone https://github.com/OpenDrift/opendrift.git
-git clone https://github.com/OpenDrift/trajan.git
+git clone https://github.com/hevgyrt/ocean_wave_tracing.git 
 
